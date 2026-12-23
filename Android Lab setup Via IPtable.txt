@@ -44,7 +44,7 @@ https://www.msys2.org/
 also run .bat script run as administrator
 
 
-
+frida -U -f com.tophat.android.app -l flutter_ssl_burp.js
 set "PATH=C:\adb;%PATH%"
 
 🔄 Toggle Proxy Installation:
